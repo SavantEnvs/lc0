@@ -1,0 +1,9 @@
+project: savantenvs/lc0
+target: fuzz_leela2onnx
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_leela2onnx/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_leela2onnx
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/lc0
+target: fuzz_syzygy
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_syzygy/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_syzygy
+    libfuzzer: true
+    timeout: 5

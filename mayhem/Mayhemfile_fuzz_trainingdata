@@ -1,0 +1,9 @@
+project: savantenvs/lc0
+target: fuzz_trainingdata
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_trainingdata/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_trainingdata
+    libfuzzer: true
+    timeout: 5

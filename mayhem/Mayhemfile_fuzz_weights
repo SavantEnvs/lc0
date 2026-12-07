@@ -1,0 +1,9 @@
+project: savantenvs/lc0
+target: fuzz_weights
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_weights/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_weights
+    libfuzzer: true
+    timeout: 5

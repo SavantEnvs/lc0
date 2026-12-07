@@ -1,0 +1,7 @@
+uci
+isready
+ucinewgame
+position startpos moves e2e4 e7e5 g1f3 b8c6 f1b5
+go nodes 10 searchmoves a7a6 g8f6
+stop
+quit
